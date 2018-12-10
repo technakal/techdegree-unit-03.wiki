@@ -3,8 +3,8 @@
 
 ### Contents
 
-[Requirements](#)  
-[Design](#)  
+[Requirements](https://github.com/technakal/techdegree-unit-03/wiki/Requirements)  
+[Design](https://github.com/technakal/techdegree-unit-03/wiki/Design)  
 [Development Documentation](https://github.com/technakal/techdegree-unit-03/wiki/Dev-Docs)  
 
 ### Project Explanation
