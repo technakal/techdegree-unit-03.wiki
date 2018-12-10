@@ -16,8 +16,8 @@
 
 ### Other Job Roles
 2. The Requirements_Form shall allow the user to enter Other_Roles into the Requirements_Form.
-  * Must use ID of "other-title"
-  * Must use placeholder of "Your Job Role"
+  a. Must use ID of "other-title"
+  b. Must use placeholder of "Your Job Role"
 3. When the user selects the Other option in Job_Roles, the Requirements_Form shall display the Other_Roles_Input.
 4. When JavaScript is disabled, the Requirements_Form shall show the Other_Roles_Input at page load.
 5. When the Shirt_Style is "Theme - JS Puns", the Requirements_Form shall allow the user to select from the following Shirt_Colors:
