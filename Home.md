@@ -9,7 +9,7 @@
 
 ### Project Explanation
 
-This project will enhance the student roster to provide additional convenience functionality for users with JavaScript enabled. For these users, the website will display a small subset of students at one time and allow the user to "page" through the students in groups of ten. Additionally, the site will allow users to search for students by first name, last name, or an incomplete portion of either.
+[TODO]
 
 ### Constraints
 
