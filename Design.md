@@ -98,6 +98,12 @@ onFormSubmit()
   // display success message
   // reset form
 
+testBlank(val)
+  // return val === '';
+
+testRegex(val, regex)
+  // return val.test(regex);
+
 returnError(field, message)
   // create error element
   // append to the DOM as display: none
@@ -111,13 +117,3 @@ returnError(field, message)
 * Credit_Card_Input: `/\d{13,19}/`
 * Zip_Code_Input: `/\d{5}/`
 * CVV_Code_Input: `/\d{3}/`
-
-# Visual Design
-
-## Fonts
-
-## Colors
-
-## Elements
-
-## Mockups
