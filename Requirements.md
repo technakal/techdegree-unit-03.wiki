@@ -32,8 +32,10 @@
 | PayPal_Type | A Payment_Type. |
 | Shirt_Style | The input field that collects the design of the t-shirt they user desires. |
 | Shirt_Color | The input field that collects the color of the t-shirt they user desires. The available options depend on the selected Shirt_Style. |
+| Success_Message | The notification informing the user that their Registration_Form has successfully processed. | 
 | Total_Cost | The payment amount required for all selected Workshops. Totals the Workshop_Cost of each selected Workshop. |
 | Validation_Error | An error returned to the user when required input doesn't match expected values, or is not present. |
+| Validation_Tests | A logical test that compares entry to the known standard of acceptability. |
 | Workshop | An activity that the user can register for. Each workshop has a Workshop_Cost. |
 | Workshop_Cost | The cost of an individual Workshop. |
 | Zip_Code | The 5-digit numeric code corresponding to the billing address of the Credit_Card_Number. Required for Credit_Card_Type payments. |
