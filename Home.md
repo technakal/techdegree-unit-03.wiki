@@ -9,7 +9,7 @@
 
 ### Project Explanation
 
-[TODO]
+This project will enhance the functionality and usability of a registration form for a Fullstack Conference. The form should hide unnecessary fields, restrict entry to meaningful combinations of fields, and validate user entry.
 
 ### Constraints
 
