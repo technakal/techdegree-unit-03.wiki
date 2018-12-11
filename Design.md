@@ -106,11 +106,11 @@ returnError(field, message)
 ```
 
 ### Regex Patterns
-Name_Input: `/\w+/i`
-Email_Input: `/[^@]+@[^@]+\.\w+/i`
-Credit_Card_Input: `/\d{13,19}/`
-Zip_Code_Input: `/\d{5}/`
-CVV_Code_Input: `/\d{3}/`
+* Name_Input: `/\w+/i`
+* Email_Input: `/[^@]+@[^@]+\.\w+/i`
+* Credit_Card_Input: `/\d{13,19}/`
+* Zip_Code_Input: `/\d{5}/`
+* CVV_Code_Input: `/\d{3}/`
 
 # Visual Design
 
