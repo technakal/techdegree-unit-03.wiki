@@ -25,20 +25,20 @@
 | No_Name_Error | The Validation_Error returned when the user fails to enter the Name in the Name_Input. "You must provide your name." |
 | No_Workshop_Error | The Validation_Error returned when the user fails to enter the Name in the Name_Input. "You must select at least one activity." | 
 | No_Zip_Code_Error | The Validation_Error returned when the user fails to enter the Name in the Name_Input. "You must provide your credit card billing zip code." |
-| Other_Role | |
-| Other_Roles_Input | |
-| Payment_Type | |
-| PayPal_Message | |
-| PayPal_Type | |
-| Shirt_Style | |
-| Shirt_Color | |
-| Total_Cost | |
-| Validation_Error | |
-| Workshop | |
-| Workshop_Cost | |
-| Workshop_Error | | 
-| Zip_Code | |
-| Zip_Code_Error | |
+| Other_Role | The "Other" option in the job role section. |
+| Other_Roles_Input | The input field that collects a user-defined role. |
+| Payment_Type | The user option that determines which type of payment will be provided for the registration. |
+| PayPal_Message | The message displayed when the user selects the Payment_Type of Bitcoin. "If you selected the PayPal option we'll take you to Paypal's site to set up your billing information, when you click “Register” below."|
+| PayPal_Type | A Payment_Type. |
+| Shirt_Style | The input field that collects the design of the t-shirt they user desires. |
+| Shirt_Color | The input field that collects the color of the t-shirt they user desires. The available options depend on the selected Shirt_Style. |
+| Total_Cost | The payment amount required for all selected Workshops. Totals the Workshop_Cost of each selected Workshop. |
+| Validation_Error | An error returned to the user when required input doesn't match expected values, or is not present. |
+| Workshop | An activity that the user can register for. Each workshop has a Workshop_Cost. |
+| Workshop_Cost | The cost of an individual Workshop. |
+| Zip_Code | The 5-digit numeric code corresponding to the billing address of the Credit_Card_Number. Required for Credit_Card_Type payments. |
+| Zip_Code_Input | The input field that collects the Zip_Code. |
+| Zip_Code_Error | The Validation_Error returned when the user enters the CVV_Code that doesn't meet the validation requirements. "Zip code must be five-digits." |
 
 ## Priority 1
 
@@ -49,18 +49,30 @@
 2. The Requirements_Form shall allow the user to enter Other_Roles into the Requirements_Form. Must use ID of "other-title". Must use placeholder of "Your Job Role".
 3. When the user selects the Other option in Job_Roles, the Requirements_Form shall display the Other_Roles_Input.
 4. When JavaScript is disabled, the Requirements_Form shall show the Other_Roles_Input at page load.
+
+### Shirt Selection
+
 5. When the Shirt_Style is "Theme - JS Puns", the Requirements_Form shall allow the user to select from the following Shirt_Colors: Cornflower Blue, Dark Slate Grey, Gold.
 6. When the Shirt_Style is "Theme - JS Puns", the Requirements_Form shall allow the user to select from the following Shirt_Colors: Tomato, Steel Blue, Dim Grey.
 7. The Requirements_Form shall only display valid combinations of Shirt_Style and Shirt_Color.
+
+### Workshops
+
 8. When the user selects the Workshop, the Requirements_Form shall disable selection for all Workshops that share the same Time as the selected Workshop.
 9. When the user deselects the Workshop, the Requirements_Form shall enable selection for all Workshops that share the same Time as the deselected Workshop.
-10. The Requirements_Form shall display the Total_Cost for the Workshops.
-11. When the user selects a Workshop, the Requirements_Form shall add the Workshop_Cost to the Total_Cost.
+10. When the user selects a Workshop, the Requirements_Form shall add the Workshop_Cost to the Total_Cost.
+11. The Requirements_Form shall display the Total_Cost for the Workshops.
+
+### Payments
+
 12. The Requirements_Form shall require the user to select one of the following Payment_Types: Credit Card, PayPal, Bitcoin.
 14. When the user selects the Credit_Card_Type, the Requirements_Form shall display the Credit_Card_Input.
 15. When the user selects the PayPal_Type, the Requirements_Form shall display the PayPal_Message.
 16. When the user selects the Bitcoin_Type, the Requirements_Form shall display the Bitcoin_Message.
 17. When the user selects the Payment_Type, the Requirements_Form shall hide all other Payment_Inputs.
+
+### Validation
+
 18. The Registration_Form shall ensure the user enters the Name.
 19. The Registration_Form shall ensure the user enters the Email_Address.
 20. The Registration_Form shall ensure that the user selects one or more Workshop.
@@ -69,7 +81,7 @@
 23. When the user pays via Credit_Card_Type, the Registration_Form shall ensure the user enters the CVV_Code.
 24. When the user enters an invalid Name, the Registration_Form shall return the Name_Error to the user.
 25. When the user enters an invalid Email_Address, the Registration_Form shall return the Email_Error to the user.
-26. When the user fails to select one or more Workshops, the Registration_Form shall return the Workshop_Error to the user.
+26. When the user fails to select one or more Workshops, the Registration_Form shall return the No_Workshop_Error to the user.
 27. When the user enters an invalid Credit_Card_Number, the Registration_Form shall return the Credit_Card_Error to the user.
 28. When the user enters an invalid Zip_Code, the Registration_Form shall return the Zip_Code_Error to the user.
 29. When the user enters an invalid CVV_Code, the Registration_Form shall return the CVV_Code_Error to the user.
