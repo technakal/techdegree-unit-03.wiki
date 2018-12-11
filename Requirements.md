@@ -4,25 +4,27 @@
 
 | Name | Description |
 | ---- | ----------- |
-| Bitcoin_Message | |
-| Bitcoin_Type | |
-| Credit_Card_Error | |
-| Credit_Card_Input | | 
-| Credit_Card_Number | |
-| Credit_Card_Type | | 
-| CVV_Code | |
-| CVV_Code_Error | |
-| Email_Address | |
-| Email_Error | |
-| Requirements_Form | |
-| Name | |
-| Name_Error | |
-| Name_Input | |
-| No_Email_Error | |
-| No_Credit_Card_Error | |
-| No_CVV_Code_Error | |
-| No_Workshop_Error | | 
-| No_Zip_Code_Error | |
+| Bitcoin_Message | The message displayed when the user selects the Payment_Type of Bitcoin. "If you selected the Bitcoin option we'll take you to the Coinbase site to set up your billing information. Due to the nature of exchanging Bitcoin, all Bitcoin transactions will be final." |
+| Bitcoin_Type | A Payment_Type. |
+| Credit_Card_Error | The Validation_Error returned when the user enters the Credit_Card_Number that doesn't meet the validation requirements. "Credit card numbers are between 13 and 19 digits." |
+| Credit_Card_Input | The input field that collects Credit_Card_Numbers. Appears when the Credit_Card_Type is selected. | 
+| Credit_Card_Number | A Payment_Type consisting of 13 to 19 numeric characters. |
+| Credit_Card_Type | A Payment_Type. Requires entry of the Credit_Card_Number, Zip_Code, and CVV_Code. | 
+| CVV_Code | The 3-digit verification code displayed on credit cards. Required for Credit_Card_Type payments. |
+| CVV_Code_Input | The input field that collects the 3-digit numeric code corresponding to the Credit_Card_Type. |
+| CVV_Code_Error | The Validation_Error returned when the user enters the CVV_Code that doesn't meet the validation requirements. "CVV code must be three-digits." |
+| Email_Address | The user's email address. Must be in the format XXXX@XXXXXX.XXX |
+| Email_Address_Input | The input field that collects the user's email address. |
+| Email_Error | The Validation_Error returned when the user enters the Email_Address that doesn't meet the validation requirements. "CVV code must be three-digits." |
+| Registration_Form | The system that collects the user's information. | 
+| Name | The user's name. |
+| Name_Input | The input field that collects the Name. |
+| No_Credit_Card_Error | The Validation_Error returned when the user fails to enter the Credit_Card_Number in the Credit_Card_Input. "You must submit payment." |
+| No_CVV_Code_Error | The Validation_Error returned when the user fails to enter the Name in the Name_Input. "You must provide the 3-digit CVV code on the back of your credit card." |
+| No_Email_Error | The Validation_Error returned when the user fails to enter the Name in the Name_Input. "You must provide your email." |
+| No_Name_Error | The Validation_Error returned when the user fails to enter the Name in the Name_Input. "You must provide your name." |
+| No_Workshop_Error | The Validation_Error returned when the user fails to enter the Name in the Name_Input. "You must select at least one activity." | 
+| No_Zip_Code_Error | The Validation_Error returned when the user fails to enter the Name in the Name_Input. "You must provide your credit card billing zip code." |
 | Other_Role | |
 | Other_Roles_Input | |
 | Payment_Type | |
