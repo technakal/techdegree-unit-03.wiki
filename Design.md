@@ -7,9 +7,6 @@
     * Shirt_Color
     * Other_Role_Input
     * Bitcoin_Message
-    * Credit_Card_Input
-    * Zip_Code_Input
-    * CVV_Code_Input
     * PayPal_Message
   * Remove the `pattern` attribute from the following fields:
     * Email_Input
