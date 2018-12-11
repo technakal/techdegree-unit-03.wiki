@@ -79,8 +79,38 @@
 
 ## Method Plan
 ### Methods
+```js
+onPageLoad()
+  // hide fields
+  // set up event listeners
+  // disable HTML-only validation and patterns
+
+onFieldChange(field)
+  // process validation rules for field
+  // return validation boolean
+
+onFieldBlur(field)
+  // check for blank
+  // return boolean
+
+onFormSubmit()
+  // validate all fields
+  // display success message
+  // reset form
+
+returnError(field, message)
+  // create error element
+  // append to the DOM as display: none
+  // unhide on the field
+
+```
 
 ### Regex Patterns
+Name_Input: `/\w+/i`
+Email_Input: `/[^@]+@[^@]+\.\w+/i`
+Credit_Card_Input: `/\d{13,19}/`
+Zip_Code_Input: `/\d{5}/`
+CVV_Code_Input: `/\d{3}/`
 
 # Visual Design
 
