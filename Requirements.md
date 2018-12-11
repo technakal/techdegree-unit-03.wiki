@@ -87,14 +87,20 @@
 28. When the user enters an invalid Zip_Code, the Registration_Form shall return the Zip_Code_Error to the user.
 29. When the user enters an invalid CVV_Code, the Registration_Form shall return the CVV_Code_Error to the user.
 
+### Submission
+
+30. The Registration_Form shall not allow submission unless the Name_Input isn't blank, the Email_Input passes Validation_Tests, one or more Workshops are selected, and the Payment_Type passes Validation_Tests.
+31. When the user successfully submits the Registration_Form, the Registration_Form shall reset all entry selections.
+
 ## Priority 2
 
-30. When the user selects the Shirt_Style, the Registration_Form shall display the Shirt_Color input.
-31. The Registration_System shall return the Validation_Error in real-time.
-32. When the user fails to enter the Email_Address, the Registration_Form shall return the No_Email_Error to the user.
-33. When {the user selects the Credit_Card_Type for Payment_Type} AND {the user fails to enter the Credit_Card_Number}, the Registration_Form shall return the No_Credit_Card_Error to the user.
-34. When the user fails to enter the Zip_Code, the Registration_Form shall return the No_Zip_Code_Error to the user.
-35. When the user fails to enter the CVV_Code, the Registration_Form shall return the No_CVV_Code_Error to the user.
+32. When the user selects the Shirt_Style, the Registration_Form shall display the Shirt_Color input.
+33. The Registration_System shall return the Validation_Error in real-time.
+34. When the user fails to enter the Email_Address, the Registration_Form shall return the No_Email_Error to the user.
+35. When {the user selects the Credit_Card_Type for Payment_Type} AND {the user fails to enter the Credit_Card_Number}, the Registration_Form shall return the No_Credit_Card_Error to the user.
+36. When the user fails to enter the Zip_Code, the Registration_Form shall return the No_Zip_Code_Error to the user.
+37. When the user fails to enter the CVV_Code, the Registration_Form shall return the No_CVV_Code_Error to the user.
+38. When the user successfully submits the Registration_Form, the Registration_Form shall display a Success_Message. 
 
 # Constraints
 
