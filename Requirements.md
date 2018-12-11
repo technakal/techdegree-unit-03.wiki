@@ -1,13 +1,27 @@
-# User Stories
-
-1. As a User, I can start typing into the first field as soon as the page loads, so I don't have to manually click into the field.
-2. As a User, I can enter a Job_Role other than the pre-defined options, so that my role can be represented.
-3. As a user, I can only select valid combinations of t-shirts and Colors, so that I'm not disappointed when I get a t-shirt that differs from my expectations.
-
-
 # Functional Requirements
 
 ## Glossary
+
+| Name | Description |
+| ---- | ----------- |
+| Requirements_Form | |
+| Name_Input | |
+| Other_Role | |
+| Other_Roles_Input | |
+| Shirt_Style | |
+| Shirt_Color | |
+| Workshop | |
+| Total_Cost | |
+| Workshop_Cost | |
+| Payment_Type | |
+| Credit_Card_Type | | 
+| Credit_Card_Input | | 
+| PayPal_Type | |
+| PayPal_Message | |
+| Bitcoin_Type | |
+| Bitcoin_Message | |
+| Email_Input | |
+
 
 ## Priority 1
 
@@ -27,14 +41,30 @@
 11. When the user selects a Workshop, the Requirements_Form shall add the Workshop_Cost to the Total_Cost.
 12. The Requirements_Form shall require the user to select one of the following Payment_Types: Credit Card, PayPal, Bitcoin.
 14. When the user selects the Credit_Card_Type, the Requirements_Form shall display the Credit_Card_Input.
-15. When the user selects the PayPal_Type, the Requirements_Form shall display the PayPal_Input.
-16. When the user selects the Bitcoin_Type, the Requirements_Form shall display the Bitcoin_Input.
+15. When the user selects the PayPal_Type, the Requirements_Form shall display the PayPal_Message.
+16. When the user selects the Bitcoin_Type, the Requirements_Form shall display the Bitcoin_Message.
 17. When the user selects the Payment_Type, the Requirements_Form shall hide all other Payment_Inputs.
-[TODO - Left off at Form validation]
+18. The Registration_Form shall ensure the Name_Input isn't blank.
+19. The Registration_Form shall ensure the user enters the Email_Address.
+20. The Registration_Form shall ensure that the user selects one or more Workshop.
+21. When the user pays via Credit_Card_Type, the Registration_Form shall ensure the user enters a valid Credit_Card_Number.
+22. When the user pays via Credit_Card_Type, the Registration_Form shall ensure the user enters the Zip_Code.
+23. When the user pays via Credit_Card_Type, the Registration_Form shall ensure the user enters the CVV_Code.
+24. When the user enters an invalid Name, the Registration_Form shall return the Name_Error to the user.
+25. When the user enters an invalid Email_Address, the Registration_Form shall return the Email_Error to the user.
+26. When the user fails to select one or more Workshops, the Registration_Form shall return the Workshop_Error to the user.
+27. When the user enters an invalid Credit_Card_Number, the Registration_Form shall return the Credit_Card_Error to the user.
+28. When the user enters an invalid Zip_Code, the Registration_Form shall return the Zip_Code_Error to the user.
+29. When the user enters an invalid CVV_Code, the Registration_Form shall return the CVV_Code_Error to the user.
 
 ## Priority 2
 
-## Priority 3
+30. When the user selects the Shirt_Style, the Registration_Form shall display the Shirt_Color input.
+31. The Registration_System shall return real-time validation Errors.
+32. When the user fails to enter the Email_Address, the Registration_Form shall return the No_Email_Error to the user.
+33. When {the user selects the Credit_Card_Type for Payment_Type} AND {the user fails to enter the Credit_Card_Number}, the Registration_Form shall return the No_Credit_Card_Error to the user.
+34. When the user fails to enter the Zip_Code, the Registration_Form shall return the No_Zip_Code_Error to the user.
+35. When the user fails to enter the CVV_Code, the Registration_Form shall return the No_CVV_Code_Error to the user.
 
 # Constraints
 
