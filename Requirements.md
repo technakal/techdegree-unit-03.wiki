@@ -4,24 +4,39 @@
 
 | Name | Description |
 | ---- | ----------- |
+| Bitcoin_Message | |
+| Bitcoin_Type | |
+| Credit_Card_Error | |
+| Credit_Card_Input | | 
+| Credit_Card_Number | |
+| Credit_Card_Type | | 
+| CVV_Code | |
+| CVV_Code_Error | |
+| Email_Address | |
+| Email_Error | |
 | Requirements_Form | |
+| Name | |
+| Name_Error | |
 | Name_Input | |
+| No_Email_Error | |
+| No_Credit_Card_Error | |
+| No_CVV_Code_Error | |
+| No_Workshop_Error | | 
+| No_Zip_Code_Error | |
 | Other_Role | |
 | Other_Roles_Input | |
+| Payment_Type | |
+| PayPal_Message | |
+| PayPal_Type | |
 | Shirt_Style | |
 | Shirt_Color | |
-| Workshop | |
 | Total_Cost | |
+| Validation_Error | |
+| Workshop | |
 | Workshop_Cost | |
-| Payment_Type | |
-| Credit_Card_Type | | 
-| Credit_Card_Input | | 
-| PayPal_Type | |
-| PayPal_Message | |
-| Bitcoin_Type | |
-| Bitcoin_Message | |
-| Email_Input | |
-
+| Workshop_Error | | 
+| Zip_Code | |
+| Zip_Code_Error | |
 
 ## Priority 1
 
@@ -44,7 +59,7 @@
 15. When the user selects the PayPal_Type, the Requirements_Form shall display the PayPal_Message.
 16. When the user selects the Bitcoin_Type, the Requirements_Form shall display the Bitcoin_Message.
 17. When the user selects the Payment_Type, the Requirements_Form shall hide all other Payment_Inputs.
-18. The Registration_Form shall ensure the Name_Input isn't blank.
+18. The Registration_Form shall ensure the user enters the Name.
 19. The Registration_Form shall ensure the user enters the Email_Address.
 20. The Registration_Form shall ensure that the user selects one or more Workshop.
 21. When the user pays via Credit_Card_Type, the Registration_Form shall ensure the user enters a valid Credit_Card_Number.
@@ -60,7 +75,7 @@
 ## Priority 2
 
 30. When the user selects the Shirt_Style, the Registration_Form shall display the Shirt_Color input.
-31. The Registration_System shall return real-time validation Errors.
+31. The Registration_System shall return the Validation_Error in real-time.
 32. When the user fails to enter the Email_Address, the Registration_Form shall return the No_Email_Error to the user.
 33. When {the user selects the Credit_Card_Type for Payment_Type} AND {the user fails to enter the Credit_Card_Number}, the Registration_Form shall return the No_Credit_Card_Error to the user.
 34. When the user fails to enter the Zip_Code, the Registration_Form shall return the No_Zip_Code_Error to the user.
